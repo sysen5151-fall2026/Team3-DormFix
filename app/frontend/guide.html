@@ -1,0 +1,11 @@
+<section class="rg-card" id="resident-guide" aria-labelledby="rg-title">
+<div class="rg-head"><div><h2 id="rg-title">Ask the repair assistant</h2><p id="rg-intro">Try a self-service check before opening a maintenance request.</p></div>
+<button class="secondary rg-lang" type="button" id="rg-lang" aria-label="切换为中文">中文</button></div>
+<form id="rg-device-form" class="rg-device-form"><label for="rg-device-code" id="rg-device-label">Equipment code</label><input id="rg-device-code" maxlength="32" placeholder="DFX-101" autocomplete="off"><button id="rg-device-go" class="secondary" type="submit">Find device</button></form>
+<div id="rg-device-card" class="rg-device-card" hidden></div>
+<div class="rg-examples" id="rg-options"></div><div id="rg-log" class="rg-log" role="log" aria-live="polite" aria-relevant="additions"></div>
+<form id="rg-form" class="rg-form"><label for="rg-input" class="rg-label">Your question</label><input id="rg-input" type="text" maxlength="600" autocomplete="off" placeholder="e.g. My kitchen disposal stopped working"><button id="rg-send" type="submit">Ask</button></form>
+<p id="rg-status" class="rg-status" role="status"></p>
+<div id="rg-actions" class="rg-actions"><button type="button" class="secondary" id="rg-resolved" hidden>It’s fixed</button>
+<button type="button" class="secondary" id="rg-draft" hidden>Prepare a repair request</button><button type="button" class="soft" id="rg-reset" hidden>New question</button></div>
+<noscript>Enable JavaScript to use the guide, or use the maintenance form below.</noscript></section>
