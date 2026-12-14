@@ -1,4 +1,2 @@
-streamlit
-fastapi
-uvicorn
-pydantic
+# The DormFix Spaces app and test suite use the Python 3.12 standard library.
+# Optional only for regenerating the supplied floor plans with tools/build_floorplan_images.py: Pillow

@@ -102,3 +102,7 @@ validation, error handling, retries, or logging.
 The team reports that it reviewed the overall content and requested no major changes. On September 20, 2026, Door424hulking formally approved [official repository PR #1](https://github.com/sysen5151-fall2026/Team3-DormFix/pull/1), which was subsequently merged by gj248-arch. AI checks supported this work alongside human review.
 
 This is a retrospective summary based on team recollection and the GitHub review record. Early session dates, exact model versions, and original prompt records are incomplete; those gaps are acknowledged rather than reconstructed. AI-use details for the other two team members have not been confirmed.
+
+## 2026-12-13 — DormFix Spaces repository preparation
+
+Zhengxu An requested that the team repository be updated from the supplied Windows demonstration package. Codex assisted with separating the runnable source and tests from the packaged runtime, adapting the Windows launchers, writing the reviewer guide and checking the build. The eight included tests passed locally using Python 3.12.14 on Windows. Peer review is tracked separately in the GitHub pull request.
