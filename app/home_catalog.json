@@ -1,0 +1,48 @@
+{
+  "units": [
+    {"id":"maple-108","resident":"resident.sam","building":"Maple Hall","number":"108","label":"Studio","description":"Open-plan living · 1 bath","floors":[["Apartment","studio-v1"]]},
+    {"id":"maple-204","resident":"resident.alex","building":"Maple Hall","number":"204","label":"1B1B","description":"1 bedroom · 1 bath","floors":[["Apartment","one-v1"]]},
+    {"id":"cedar-01","resident":"resident.jamie","building":"Cedar House","number":"01","label":"House","description":"2 bedrooms · 2 floors","floors":[["Ground floor","house-ground-v1"],["Upper floor","house-upper-v1"]]}
+  ],
+  "plans": {
+    "studio-v1":{"rooms":[["open","Living & sleeping","studio",[60,50,570,540]],["kitchen","Kitchenette","kitchen",[630,50,310,270]],["bath","Bathroom","bath",[630,320,310,270]]],
+      "doors":[[630,120,"down",108,0],[630,405,"down",75,1],[305,590,"right",80,-1]]},
+    "one-v1":{"rooms":[["living","Living room","living",[60,50,560,310]],["bed","Bedroom","bed",[620,50,320,350]],["kitchen","Kitchen","kitchen",[60,360,400,230]],["entry","Entry","entry",[460,360,160,230]],["bath","Bathroom","bath",[620,400,320,190]]],
+      "doors":[[485,360,"right",95,-1],[620,270,"down",75,1],[460,445,"down",83,-1],[620,475,"down",65,1],[490,590,"right",87,-1]]},
+    "house-ground-v1":{"rooms":[["living","Living room","living",[60,50,520,320]],["kitchen","Kitchen","kitchen",[580,50,360,320]],["dining","Dining room","dining",[60,370,300,220]],["entry","Entry hall","entry",[360,370,360,220]],["stairs","Stairs","stairs",[720,370,220,220]]],
+      "doors":[[396,370,"right",105,-1],[627,370,"right",77,-1],[360,440,"down",85,-1],[720,433,"down",99,0],[480,590,"right",95,-1]]},
+    "house-upper-v1":{"rooms":[["main","Main bedroom","bed",[60,50,450,330]],["second","Second bedroom","bed",[510,50,430,330]],["bath","Bathroom","bath",[60,380,300,210]],["landing","Landing","entry",[360,380,360,210]],["stairs","Stairs","stairs",[720,380,220,210]]],
+      "doors":[[390,380,"right",85,-1],[596,380,"right",90,-1],[360,448,"down",84,-1],[720,445,"down",90,0]]}
+  },
+  "fixtures": {
+    "sink":{"label":"Sink & drain","category":"plumbing","issues":["Leak below the sink","Tap is dripping","Slow drain","Other issue"]},
+    "wall":{"label":"Wall surface","category":"general","issues":["Peeling paint","Water stain","Crack in the wall","Other issue"]},
+    "floor":{"label":"Floor surface","category":"general","issues":["Standing water","Damaged flooring","Loose tile","Other issue"]},
+    "ceiling":{"label":"Ceiling","category":"general","issues":["Water dripping","Peeling finish","Ceiling stain","Other issue"]},
+    "door":{"label":"Door or window","category":"general","issues":["Will not close","Water by the frame","Damaged hardware","Other issue"]},
+    "stairs":{"label":"Steps & handrail","category":"general","issues":["Loose handrail","Damaged step","Other issue"]},
+    "unknown":{"label":"Other / source unknown","category":"general","issues":["Water leak, source unknown","Other issue"]}
+  },
+  "roomFixtures":{
+    "kitchen":["sink","floor","wall","ceiling","unknown"],"bath":["sink","floor","wall","ceiling","unknown"],
+    "living":["wall","floor","door","ceiling","unknown"],"studio":["wall","floor","door","ceiling","unknown"],
+    "bed":["wall","ceiling","door","floor","unknown"],"dining":["wall","floor","ceiling","unknown"],
+    "entry":["door","floor","wall","unknown"],"stairs":["stairs","wall","floor","unknown"]
+  },
+  "equipment":{
+    "dishwasher":{"label":"Dishwasher","category":"appliances","brand":"Whirlpool","model":"WDF520PADM","manual":"https://www.whirlpool.com/owners-center-pdp.WDF520PADM.html","tile":0,"issues":["Will not start","Will not drain","Water leaking","Unusual noise","Other issue"]},
+    "fridge":{"label":"Refrigerator","category":"appliances","brand":"DormFix demo inventory","model":"Compact R1","tile":1,"issues":["Not cooling","Water collecting inside","Unusual noise","Other issue"]},
+    "thermostat":{"label":"Thermostat","category":"electrical","brand":"Nest","model":"Classroom thermostat T1","tile":2,"issues":["Display is blank","Temperature does not change","Other issue"]},
+    "fan":{"label":"Exhaust fan","category":"electrical","brand":"DormFix demo inventory","model":"Vent V1","tile":3,"issues":["Will not turn on","Noisy operation","Other issue"]},
+    "lamp":{"label":"Ceiling light","category":"electrical","brand":"DormFix demo inventory","model":"Round L1","tile":4,"issues":["Will not turn on","Flickering","Other issue"]},
+    "disposal":{"label":"Garbage disposal","category":"appliances","brand":"InSinkErator","model":"Classroom disposal","tile":5,"issues":["Will not start","Unusual noise","Water leaking","Other issue"]}
+  },
+  "installed": [
+    ["maple-204",0,"kitchen","DFX-201","dishwasher"],["maple-204",0,"kitchen","MH204-FR1","fridge"],["maple-204",0,"kitchen","DFX-101","disposal"],
+    ["maple-204",0,"living","MH204-TH1","thermostat"],["maple-204",0,"bed","MH204-LT1","lamp"],["maple-204",0,"bath","MH204-V1","fan"],
+    ["maple-108",0,"kitchen","MH108-DW1","dishwasher"],["maple-108",0,"kitchen","MH108-FR1","fridge"],["maple-108",0,"kitchen","DFX-102","disposal"],
+    ["maple-108",0,"open","MH108-TH1","thermostat"],["maple-108",0,"bath","MH108-V1","fan"],
+    ["cedar-01",0,"kitchen","CH01-DW1","dishwasher"],["cedar-01",0,"kitchen","CH01-FR1","fridge"],["cedar-01",0,"living","CH01-TH1","thermostat"],
+    ["cedar-01",0,"dining","CH01-LT1","lamp"],["cedar-01",1,"main","CH01-LT2","lamp"],["cedar-01",1,"second","CH01-LT3","lamp"],["cedar-01",1,"bath","CH01-V1","fan"]
+  ]
+}
