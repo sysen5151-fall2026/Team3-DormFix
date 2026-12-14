@@ -1,12 +1,20 @@
 # Environment
 
-## Current Chapter 2 increment
+## DormFix Spaces
+
+The December 1, 2026 edition runs with Python 3.12, SQLite and a desktop browser. Launch `run.py` from the repository root. The app uses Python's HTTP server and the HTML, CSS and JavaScript files in `app/frontend/`. No third-party Python packages are required to run the product or the tests.
+
+The source distribution uses an installed interpreter. The Windows launcher also recognizes the team's portable interpreter if one is already present in `runtime/`. The optional development script `tools/build_floorplan_images.py` uses Pillow to regenerate the included illustrations.
+
+Use [the README](../README.md) for the working configuration. The entries below document earlier design decisions.
+
+## Chapter 2 prototype
 
 The canned UC.1 scenario runs with `python app.py` using Python 3.12 and the
 standard library plus local stub modules. It was checked with Python 3.12.14.
 No web server, database, or language-model service is started by this increment.
 
-## Planned toolchain
+## Original toolchain plan
 
 These selections describe the planned runtime integration, as recorded in
 [ADR-0001](adr/0001-initial-toolchain.md). They are not all implemented in the
